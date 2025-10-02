@@ -1,0 +1,11 @@
+# Basic summarization
+python main.py "Your text here"
+
+# Detailed analysis
+python main.py "Your text here" --detailed
+
+# From file
+python main.py input.txt --file --method hybrid
+
+# Save to file
+python main.py "Your text" --output results.json --detailed
